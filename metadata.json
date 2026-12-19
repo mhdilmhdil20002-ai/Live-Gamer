@@ -1,0 +1,6 @@
+{
+  "name": "YouTuber Simulator 3D",
+  "description": "Immersive first-person 3D YouTuber life simulation with apartment upgrades, open city, CreatorOS, dynamic AI viewers, livestreaming, and full Arabic RTL support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
